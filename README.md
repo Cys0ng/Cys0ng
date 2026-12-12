@@ -13,4 +13,4 @@ unit-test generation, and the data-science and machine-learning work behind them
 
 **Languages:** Python · Java · Go · C · C++ · JavaScript · TypeScript · SQL  
 **AI / ML:** LangGraph · LangChain · LLM APIs (Gemini) · pandas · NumPy · scikit-learn · Jupyter  
-**Engineering:** FastAPI · Docker · Git · GitHub Actions · Linux · pytest · JUnit
+**Engineering:** FastAPI · Django · Spring Boot · Docker · Git · GitHub Actions · Linux · pytest · JUnit
